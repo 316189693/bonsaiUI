@@ -15,9 +15,6 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.4",
     "vite": "^5.4.21",
-    "vite-plugin-mock": "^3.0.2"
-  },
-  "engines": {
-    "node": "^20 || >=22"
+    "vite-plugin-mock": "^2.9.6"
   }
 }
